@@ -1,0 +1,7 @@
+{
+  "typescript.preferences.importModuleSpecifier": "project-relative",
+  "sonarlint.connectedMode.project": {
+    "connectionId": "nanogiants",
+    "projectKey": "nanogiants_crosscom-its-server"
+  }
+}

@@ -1,0 +1,6 @@
+config:
+  aws:region: eu-central-1
+  crosscom-frontend:domain: nanogiants-services.de
+  crosscom-frontend:resource-naming-key: crosscom-its-frontend-staging
+  # resource-naming-short-key should not be longer than 20 characters and only contain lowercase letters, numbers and dashes
+  crosscom-frontend:resource-naming-short-key: cross-front-staging

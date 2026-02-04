@@ -1,0 +1,385 @@
+{
+  "navigation": {
+    "mediators": "Security Mediators",
+    "collections": "Collections",
+    "dashboard": "Dashboard",
+    "faq": "FAQ",
+    "about": "About",
+    "search": "Search",
+    "menu": "Open user menu"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions (FAQ)",
+    "description": "Here you can find answers to the most common questions about using the CrossCom ITS platform.",
+    "needMoreHelp": "Need more help?",
+    "helpText": "If you can't find your question here, you can:",
+    "helpOptions": {
+      "contactMediators": "Contact the security mediators",
+      "useInfoIcon": "Use the info icon (ℹ️) in the header for more help",
+      "useSearch": "Use the search function to find specific content"
+    },
+    "questions": {
+      "whatIsPlatform": "What is the CrossComITS platform?",
+      "whoCanUse": "Who can use this app?",
+      "isFree": "Do I have to pay to use the platform?",
+      "whatIsMediator": "What is a \"mediator\"?",
+      "dontUnderstand": "What if I don't understand something?",
+      "dataSecure": "Is my data safe here?",
+      "canDownload": "Can I download and reuse the learning materials?",
+      "canModify": "Can I modify the stories or examples for my own group or class?"
+    },
+    "answers": {
+      "whatIsPlatform": "CrossComITS is a learning platform that helps you stay safe online. You can explore simple stories, tips, and tools about digital security; all designed for real everyday situations.",
+      "whoCanUse": "Everyone is welcome! The platform is especially made for people who want to improve their digital skill; including seniors, migrants, and younger users.",
+      "isFree": "No, the platform is completely free to use.",
+      "whatIsMediator": "A mediator is a person from your community who helps others learn how to use digital tools safely. They may organize workshops or answer your questions through the app.",
+      "dontUnderstand": "No problem! You can repeat stories, read step-by-step instructions, or ask a mediator for help.",
+      "dataSecure": "Yes. Your personal information is never shared. You can use the platform without giving your real name, and you don't need to create an account to access learning content.",
+      "canDownload": "Yes! All the learning content on CrossComITS is provided as Open Educational Resources (OER). That means you can download, use, and share it freely, as long as you follow the license terms.",
+      "canModify": "Yes, you are welcome to adapt the content to better fit your audience — for example, translating it or changing the context as long as you mention that it came from CrossComITS."
+    }
+  },
+  "about": {
+    "title": "About the Project",
+    "intro": {
+      "question": "Do you ever feel unsure about using your phone, the internet, or apps?",
+      "support": "You're not alone; and we're here to help."
+    },
+    "project": {
+      "name": "The project is a collaboration between universities, developers, and educators in Germany; and it's funded by the German Federal Ministry of Education and Research (BMBF).",
+      "goal": "This platform is made for you, with you, and with real stories from people like you.",
+      "diversity": "We believe in diversity, inclusion, and belonging. That's why our goal is: Everyone should feel comfortable here – regardless of age, background, or knowledge about technology.",
+      "community": "And the best part: You're not alone! Here you can exchange ideas with real people, ask questions, and share your experiences."
+    },
+    "development": {
+      "title": "We create:",
+      "materials": "Easy-to-understand learning tools created by our mediators (like stories and games)",
+      "platform": "A friendly online platform for learning about cybersecurity",
+      "support": "Support from helpers (mediators) who guide others possibly in your community"
+    },
+    "description": "CrossComITS is a learning space where you can discover simple, useful ways to stay safe online and use digital tools with more confidence.",
+    "learning": {
+      "title": "Here, you can explore stories, games, and step-by-step tips based on real-life situations; things that can help you in everyday life:",
+      "fakeMessages": "How to spot fake messages (like WhatsApp scams or strange emails)",
+      "dataProtection": "How to protect your personal data",
+      "passwords": "How to set strong passwords",
+      "helpOthers": "How to help friends or family with digital problems"
+    },
+    "platform": {
+      "forYou": "This platform is made for you, with you, and with real stories from people like you.",
+      "noExpert": "You don't need to be a tech expert.",
+      "noAccount": "You don't even need an account to start learning.",
+      "ownPace": "You can go at your own pace; and ask a local mediator if you need help."
+    },
+    "callToAction": "Ready to learn something useful for your everyday life? Let's get started!"
+  },
+  "language": {
+    "switchLanguage": "Switch language",
+    "german": "Deutsch",
+    "english": "English"
+  },
+  "sorting": {
+    "newest": "Newest",
+    "oldest": "Oldest",
+    "mostViewed": "Most Viewed",
+    "mostPopular": "Most Popular"
+  },
+  "home": {
+    "universityChip": "A University of Siegen Project",
+    "heroTitle": "Safe on the Internet!",
+    "heroDescription": "Stay safe on the internet with CrossCom ITS! Discover practical posts and protect yourself from cyber threats. Become part of our community!",
+    "section2Title": "Move safely and self-determined on the web",
+    "section2Description": "Our security mediators are experts in their respective fields and help you become more secure when dealing with the Internet, either on-site or online. Get to know the security mediators and their provided content on their profiles.",
+    "toMediatorsButton": "To the Security Mediators",
+    "section3Title": "Qualified Content",
+    "section3Description": "Our goal is to initiate engagement with the topic of data security together with committed people in their respective existing communities and networks.",
+    "showMoreButton": "Show More",
+    "section4Title": "Want to share your knowledge? Become a knowledge mediator",
+    "section4Description": "Our goal is to initiate engagement with the topic of data security together with committed people in their respective existing communities and networks.",
+    "joinNowButton": "Join Now!"
+  },
+  "mediators": {
+    "singleResult": "1 result",
+    "multipleResults": "{{count}} results",
+    "openFilter": "Open filter",
+    "collections": "Collections",
+    "profile": "Profile",
+    "viewProfile": "View Profile",
+    "posts": "Posts",
+    "filterByTags": "Filter by tags"
+  },
+  "posts": {
+    "publishedOn": "Post published on {{date}}"
+  },
+  "collections": {
+    "publishedOn": "Collection published on {{date}}"
+  },
+  "profile": {
+    "contact": "Contact",
+    "aboutMe": "About Me",
+    "skills": "Skills",
+    "phone": "Phone",
+    "email": "Email",
+    "job": "Job",
+    "languages": "Languages",
+    "interests": "Interests",
+    "emailPublicLabel": "Public Email",
+    "emailVisibilityNote": "Your email address is always visible to other mediators and moderators. With this setting, you can decide whether it is also displayed publicly."
+  },
+  "dashboard": {
+    "unpublishedCollections": "Unpublished Collections",
+    "unpublishedPosts": "Unpublished Posts",
+    "postsToReview": "Posts to Review",
+    "yourCollections": "Your Collections",
+    "yourPosts": "Your Posts",
+    "newCollection": "New Collection",
+    "newPost": "New Post",
+    "showMoreCollections": "More Collections",
+    "showMorePosts": "More Posts",
+    "article": "Article",
+    "h5p": {
+      "h5p": "H5P",
+      "ownContributions": "Your Contributions",
+      "createNew": "Create New H5P Content",
+      "contentId": "ContentId: {{contentId}}",
+      "deleteTitle": "Delete H5P Content",
+      "deleteBody": "Do you really want to delete this H5P content? This action cannot be undone.",
+      "deleteSuccess": "H5P content deleted",
+      "deleteError": "Error deleting H5P content"
+    },
+    "hypermediaNovel": "Hypermedia Novel",
+    "personalArea": "Personal Area",
+    "collections": "Collections",
+    "posts": "Posts",
+    "h5pContent": "H5P Content",
+    "hymnContent": "HYMN Content",
+    "hymn": {
+      "loading": "Loading...",
+      "ownContributions": "Your Contributions",
+      "otherContributions": "Other Contributions",
+      "createNew": "Create New HYMN Content",
+      "hymnKey": "HymnKey: [{{key}}]",
+      "deleteTitle": "Delete HYMN Content",
+      "deleteBody": "Do you really want to delete this HYMN content? This action cannot be undone.",
+      "deleteSuccess": "HYMN content deleted",
+      "deleteError": "Error deleting HYMN content",
+      "errorLoadingEditor": "Error loading new HYMN editor"
+    },
+    "moderatePosts": "Moderate Posts",
+    "manageUsersRoles": "Manage Users & Roles",
+    "profile": "Profile",
+    "settings": "Settings",
+    "publicProfile": "Public Profile",
+    "inviteUser": "Invite User",
+    "logout": "Logout",
+    "hello": "Hello {{email}}",
+    "edit": "Edit",
+    "duplicate": "Duplicate",
+    "archive": "Archive",
+    "more": "More",
+    "saveCollection": "Save Collection",
+    "collectionName": "Collection Name",
+    "descriptionText": "Description Text",
+    "addPostsToCollection": "Add posts to your collection!",
+    "addPost": "Add Post",
+    "savePost": "Save Post",
+    "preview": "Preview",
+    "exitPreview": "Exit Preview",
+    "title": "Title",
+    "description": "Description",
+    "createPostsCollections": "Create your own posts and collections!",
+    "saving": "Saving...",
+    "save": "Save",
+    "yourData": "Your Data"
+  },
+  "common": {
+    "scrollBackToTop": "Scroll back to top",
+    "back": "Back",
+    "search": "Search",
+    "download": "Download",
+    "add": "Add",
+    "delete": "Delete",
+    "close": "Close",
+    "saved": "Saved"
+  },
+  "accessibility": {
+    "search": "Search",
+    "showFaqHelp": "Show FAQ/Help",
+    "showInfo": "Show Info",
+    "showNotifications": "Show Notifications",
+    "openUserMenu": "Open user menu"
+  },
+  "welcome": {
+    "title": "Hello, nice that you are here!",
+    "subtitle": "Welcome to our community for security and privacy on the web!",
+    "introduction": "Here we speak openly, honestly – and as friends. Because: Together we create a protected space where everyone can learn – no matter how much you already know.",
+    "audience": "Whether young or old, new to the web or digitally savvy for years: You are in the right place here.",
+    "callToAction": "Let's go – make yourself comfortable and discover how to move more safely through the Internet!",
+    "tooltipExplanation": "Tip: When you hover over an icon or button, a small explanation appears – these are called tooltips. They help you find your way around quickly.",
+    "understood": "Understood"
+  },
+  "onboarding": {
+    "title": "Welcome to CrossComITS!",
+    "subtitle": "Let us show you in a few steps what awaits you here",
+    "skip": "Skip",
+    "next": "Next",
+    "back": "Back",
+    "getStarted": "Get Started!",
+    "steps": {
+      "welcome": {
+        "title": "Hello, nice that you are here! 👋",
+        "description": "Welcome to our community for security and privacy on the web! Here we speak openly, honestly – and as friends. Together we create a protected space where everyone can learn – no matter how much you already know. Whether young or old, new to the web or digitally savvy for years: You are in the right place here."
+      },
+      "platform": {
+        "title": "What can you expect here? 🌟",
+        "description": "CrossComITS is your platform for digital security. Discover stories, tips and tools for digital security, all specially designed for real everyday situations. Let's go – make yourself comfortable and discover how to move more safely through the Internet!"
+      },
+      "community": {
+        "title": "Learn together 🤝",
+        "description": "Connect with security mediators, ask questions and benefit from the experiences of others. Save interesting posts in your own collections and organize them by topics. You can activate or deactivate help tips at any time."
+      },
+      "pwa": {
+        "title": "Use as an App 📱",
+        "description": "You can save this website like an app directly on your home screen for faster access.\n\n📱 On mobile: Tap the menu (⋮) and select 'Add to Home Screen'.\n\n🖥️ On desktop: Look for the install icon (+) in your browser's address bar.\n\n💡 Tip: When you hover over icons or buttons, helpful tooltips appear to guide you!"
+      }
+    }
+  },
+  "guidelines": {
+    "collections": {
+      "title": "What are Collections?",
+      "description": "Have you discovered an exciting post that you want to read again later? Then simply save it to your collection! With collections, you can easily bookmark posts from other users (and categorize them thematically into albums) – clearly organized and always at hand.",
+      "tip": "Tip: You can also pin your collections to your profile. This way you show others which topics interest you and which posts you find particularly worth reading.",
+      "settings": "Whether your collections remain private or are publicly visible is up to you – simply in your settings."
+    }
+  },
+  "pwa": {
+    "title": "Would you like to use the platform like an app? No problem!",
+    "description": "You can save this website like an app directly on your home screen – so you can access it faster.",
+    "install": {
+      "title": "Install App",
+      "button": "Install",
+      "install": "Install",
+      "ios": "Add",
+      "description": {
+        "default": "Install the platform as an app for faster access directly from your home screen.",
+        "ios": "Tap the share icon and select 'Add to Home Screen' to install the app.",
+        "manual": "To install this app, look for the install icon in your browser's address bar or check your browser's menu for 'Install app' or 'Add to Home Screen' option."
+      }
+    },
+    "mobile": {
+      "banner": {
+        "title": "Install CrossComITS App",
+        "description": {
+          "default": "Get faster access and work offline",
+          "ios": "Add to Home Screen for quick access"
+        }
+      },
+      "title": "On your phone:",
+      "android": {
+        "title": "Android (e.g. Samsung, Xiaomi, etc.):",
+        "step1": "1. Open the platform in the internet (e.g. with Chrome browser).",
+        "step2": "2. At the top right you see three dots (⋮). Tap on them.",
+        "step3": "3. Then select \"Add to Home Screen\".",
+        "step4": "4. Confirm – done! Now there's an icon on your phone, just like an app."
+      },
+      "iphone": {
+        "title": "iPhone:",
+        "step1": "1. Open the platform in Safari browser.",
+        "step2": "2. At the bottom you see a box with an upward arrow (🡱). Tap on it.",
+        "step3": "3. Select \"Add to Home Screen\".",
+        "step4": "4. Confirm again – and you'll find the platform as an app on your home screen."
+      }
+    },
+    "desktop": {
+      "title": "On computer (e.g. with Chrome or Edge):",
+      "step1": "1. Open the platform in the browser.",
+      "step2": "2. At the top – far right in the address bar – a small plus sign [+] or a box appears.",
+      "step3": "3. Click on it, then select \"Install app\".",
+      "step4": "4. The platform opens like a program – completely without browser around it!"
+    },
+    "conclusion": "After that you can start the platform directly – without detour through the browser!"
+  },
+  "offline": {
+    "title": "You're offline",
+    "description": "It looks like you don't have an internet connection right now. Some features may not be available, but you can still access cached content.",
+    "reload": "Reload page",
+    "retry": "Try again",
+    "backOnline": "You're back online! Click reload to refresh the page.",
+    "checkConnection": "Please check your internet connection and try again.",
+    "features": {
+      "title": "Available offline:",
+      "description": "• View previously loaded content\n• Edit drafts (saved locally)\n• Browse cached pages"
+    }
+  },
+  "network": {
+    "offline": "You're offline. Some features may be limited.",
+    "backOnline": "You're back online!"
+  },
+  "preferences": {
+    "hintsEnabled": "Show hints",
+    "hintsDescription": "Show helpful hints and tips when visiting a page for the first time",
+    "hintsDisabledInfo": "If you want to enable hints again, you can change this setting here at any time.",
+    "resetGuidelines": "Reset all hints",
+    "resetGuidelinesDescription": "All previously shown hints will be reset and displayed again on the next visit",
+    "hintsAndTips": "Hints & Tips",
+    "resetSuccessMessage": "All hints have been reset - Hints will be displayed again on your next visit!",
+    "installApp": "Install as App",
+    "installAppDescription": "Install the platform as an app on your device for faster access",
+    "showInstallGuide": "Show installation guide",
+    "showOnboarding": "Show introduction",
+    "showOnboardingDescription": "Show the platform introduction again"
+  },
+  "tooltips": {
+    "faq": "Open frequently asked questions",
+    "help": "Show help for mediators",
+    "notifications": "Show notifications",
+    "userMenu": "Open user menu",
+    "language": "Switch language"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "noNotifications": "No notifications",
+    "markAllAsRead": "Mark all as read",
+    "markAsRead": "Mark as read",
+    "delete": "Delete",
+    "newPostForReview": "New post for review",
+    "postPendingDescription": "The post \"{{title}}\" is waiting for approval.",
+    "errorFetchingNotifications": "Error loading notifications",
+    "errorMarkingAsRead": "Error marking as read",
+    "errorDeleting": "Error deleting notification",
+    "viewPost": "View post",
+    "reviewPost": "Review post",
+    "from": "from",
+    "justNow": "Just now",
+    "minutesAgo": "{{count}} minutes ago",
+    "hoursAgo": "{{count}} hours ago",
+    "daysAgo": "{{count}} days ago",
+    "weeksAgo": "{{count}} weeks ago"
+  },
+  "contactAuthor": {
+    "title": "Contact Author",
+    "buttonText": "Contact Author",
+    "description": "Remember to be nice to each other",
+    "form": {
+      "title": "Subject",
+      "titlePlaceholder": "What is your message about?",
+      "email": "Your Email Address",
+      "emailPlaceholder": "your@email.com",
+      "message": "Message",
+      "messagePlaceholder": "Write your message here...",
+      "send": "Send Message",
+      "cancel": "Cancel"
+    },
+    "validation": {
+      "titleRequired": "Subject is required",
+      "titleMaxLength": "Subject must be 200 characters or less",
+      "emailRequired": "Email address is required",
+      "emailInvalid": "Email address is invalid",
+      "messageRequired": "Message is required",
+      "messageMaxLength": "Message must be 1000 characters or less"
+    },
+    "success": "Your message has been sent successfully!",
+    "error": "Error sending message. Please try again.",
+    "authorNotFound": "Author not found"
+  }
+}

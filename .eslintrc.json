@@ -1,0 +1,62 @@
+{
+  "root": true,
+  "ignorePatterns": ["**/*"],
+  "plugins": ["@nx", "eslint-plugin-prettier", "import"],
+  "overrides": [
+    {
+      "files": ["*.ts", "*.tsx", "*.js", "*.jsx"],
+      "extends": ["eslint-config-prettier"],
+      "rules": {
+        "import/order": [
+          "error",
+          {
+            "pathGroupsExcludedImportTypes": ["builtin"],
+            "groups": [["builtin", "external"], "internal", "parent", "sibling"],
+            "pathGroups": [
+              {
+                "pattern": "@crosscom-its/**",
+                "group": "external",
+                "position": "after"
+              }
+            ],
+            "newlines-between": "always",
+            "alphabetize": {
+              "order": "asc"
+            }
+          }
+        ],
+        "@nx/enforce-module-boundaries": [
+          "error",
+          {
+            "allow": [],
+            // update depConstraints based on your tags
+            "depConstraints": [
+              {
+                "sourceTag": "scope:shared-nest",
+                "onlyDependOnLibsWithTags": ["scope:shared-nest"]
+              },
+              {
+                "sourceTag": "scope:server",
+                "onlyDependOnLibsWithTags": ["scope:shared-nest"]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["*.ts", "*.tsx"],
+      "extends": ["plugin:@nx/typescript"],
+      "rules": {}
+    },
+    {
+      "files": ["*.js", "*.jsx"],
+      "extends": ["plugin:@nx/javascript"],
+      "rules": {}
+    }
+  ]
+}
+
+// TODO:
+// disable any
+// enforce self closing react tags

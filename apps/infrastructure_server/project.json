@@ -1,0 +1,88 @@
+{
+  "name": "infrastructure_server",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/infrastructure_server",
+  "projectType": "application",
+  "targets": {
+    "up": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/infrastructure_server"
+      },
+      "configurations": {
+        "development": {
+          "command": "pulumi up --stack nanogiantsgmbh/crosscom-server/development --yes"
+        },
+        "staging": {
+          "command": "pulumi up --stack nanogiantsgmbh/crosscom-server/staging --yes"
+        },
+        "production": {
+          "command": "pulumi up --stack nanogiantsgmbh/crosscom-server/production --yes"
+        }
+      }
+    },
+    "destroy": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/infrastructure_server"
+      },
+      "configurations": {
+        "development": {
+          "command": "pulumi destroy --stack nanogiantsgmbh/crosscom-server/development --yes"
+        },
+        "staging": {
+          "command": "pulumi destroy --stack nanogiantsgmbh/crosscom-server/staging --yes"
+        },
+        "production": {
+          "command": "pulumi destroy --stack nanogiantsgmbh/crosscom-server/production --yes"
+        }
+      }
+    },
+    "preview": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/infrastructure_server"
+      },
+      "configurations": {
+        "development": {
+          "command": "pulumi preview --stack nanogiantsgmbh/crosscom-server/development"
+        },
+        "staging": {
+          "command": "pulumi preview --stack nanogiantsgmbh/crosscom-server/staging"
+        },
+        "production": {
+          "command": "pulumi preview --stack nanogiantsgmbh/crosscom-server/production"
+        }
+      }
+    },
+    "lint": {
+      "executor": "@nx/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["apps/infrastructure_server/src/**/*.{ts,tsx}"]
+      },
+      "configurations": {
+        "fix": {
+          "fix": true
+        }
+      }
+    },
+    "format-check": {
+      "executor": "nx:run-commands",
+      "outputs": [],
+      "options": {
+        "command": "prettier --check \"src/**/*.{ts,tsx}\"",
+        "cwd": "apps/infrastructure_server"
+      }
+    },
+    "format-write": {
+      "executor": "nx:run-commands",
+      "outputs": [],
+      "options": {
+        "command": "prettier --write \"src/**/*.{ts,tsx}\"",
+        "cwd": "apps/infrastructure_server"
+      }
+    }
+  },
+  "tags": []
+}

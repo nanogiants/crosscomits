@@ -1,0 +1,10 @@
+config:
+  aws:region: eu-central-1
+  crosscom-server:dbPassword:
+    secure: AAABAKeTLPA1AsWQ7oNVOZssL0UpzHGvjkc+/qjCEqAJ+VIYdbIx9KeMrUgFfT0lk9aJEw==
+  crosscom-server:domain: nanogiants-services.de
+  crosscom-server:mongoDbPassword:
+    secure: AAABAC/Plq+B26ULFxD07+Whi/BxEr/uR3G/U92YJknpjEZ8UnYZgV7YamKcm/nR7bb73w==
+  crosscom-server:resource-naming-key: crosscom-its-server-development
+  # resource-naming-short-key should not be longer than 20 characters and only contain lowercase letters, numbers and dashes
+  crosscom-server:resource-naming-short-key: cross-server-dev

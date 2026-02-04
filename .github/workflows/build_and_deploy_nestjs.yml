@@ -1,0 +1,99 @@
+name: Build and Deploy NestJS Projects
+
+on:
+  workflow_dispatch:
+    inputs:
+      configuration:
+        description: 'Configuration to use'
+        required: true
+        type: choice
+        options:
+          - development
+          - staging
+          - production
+      project:
+        description: 'Project to build'
+        required: true
+        type: choice
+        options:
+          - server
+      deploy:
+        description: 'Deploy image to ECS'
+        required: true
+        type: boolean
+
+permissions:
+  contents: read
+  packages: write
+  id-token: write
+
+jobs:
+  load-dotenv:
+    uses: nanogiants/nanogiants-reusable-actions/.github/workflows/_load_dotenv_from_1password.yml@master
+    with:
+      item_reference: CrossComITS/CrossComITS_${{ inputs.project }}_${{ inputs.configuration }}_Dotenv/.env.${{ inputs.configuration }}
+    secrets:
+      OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
+  load-mongodb-cert:
+    uses: nanogiants/nanogiants-reusable-actions/.github/workflows/_load_dotenv_from_1password.yml@master
+    with:
+      item_reference: CrossComITS/CrossComITS_${{ inputs.project }}_${{ inputs.configuration }}_mongodb_cert/global-bundle.pem
+    secrets:
+      OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
+
+  build-and-push-to-ecr:
+    needs: [load-dotenv, load-mongodb-cert]
+    uses: nanogiants/nanogiants-reusable-actions/.github/workflows/_nx_build_and_push_docker_image_to_aws_ecr.yml@feature/_nx_build_and_push_docker_image_to_aws_ecr_additional_files
+    with:
+      project: ${{ inputs.project }}
+      project-prefix: apps
+      repository: crosscom-its-${{ inputs.project }}-${{ inputs.configuration }}
+      oidc_role: arn:aws:iam::151297919365:role/crosscom-its-${{ inputs.project }}-${{ inputs.configuration }}-github-deploy-role
+      aws_region: eu-central-1
+      dotenv_path: 'src/assets/.env'
+      additional_file_1_path: 'src/assets/global-bundle.pem'
+    secrets:
+      APPLICATION_DOTENV: ${{ needs.load-dotenv.outputs.dotenv }}
+      ADDITIONAL_FILE_1: ${{ needs.load-mongodb-cert.outputs.dotenv }}
+
+  deploy-to-ecs-with-fargate:
+    if: inputs.deploy == true
+    needs: [build-and-push-to-ecr]
+    uses: nanogiants/nanogiants-reusable-actions/.github/workflows/_deploy_docker_image_to_aws_fargate.yml@master
+    with:
+      oidc_role: arn:aws:iam::151297919365:role/crosscom-its-${{ inputs.project }}-${{ inputs.configuration }}-github-deploy-role
+      image: ${{ needs.build-and-push-to-ecr.outputs.image }}
+      aws_region: eu-central-1
+      ecs_service: crosscom-its-${{ inputs.project }}-${{ inputs.configuration }}-service
+      ecs_cluster: crosscom-its-${{ inputs.project }}-${{ inputs.configuration }}-cluster
+      ecs_task_definition_family: crosscom-its-${{ inputs.project }}-${{ inputs.configuration }}-task-definition
+      ecs_container_name: crosscom-its-${{ inputs.project }}-${{ inputs.configuration }}-container
+
+  load-sentry-auth-token:
+    needs: [deploy-to-ecs-with-fargate]
+    runs-on: ubuntu-22.04
+    outputs:
+      SENTRY_AUTH_TOKEN: ${{ steps.get-sentry-auth-token.outputs.SENTRY_AUTH_TOKEN }}
+    steps:
+      - name: Install 1Password CLI
+        uses: 1password/install-cli-action@v1
+        with:
+          version: 2.18.0
+      - name: Run 1Password CLI command to get sentry auth token
+        id: get-sentry-auth-token
+        env:
+          OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
+        run: |
+          echo "SENTRY_AUTH_TOKEN=$(op read 'op://CrossComITS/CrossComITS_server_SentryAuthToken/password')" >> "$GITHUB_OUTPUT"
+
+  upload-sentry-sourcemaps:
+    needs: [deploy-to-ecs-with-fargate, load-sentry-auth-token]
+    uses: nanogiants/nanogiants-reusable-actions/.github/workflows/_nx_upload_sentry_sourcemaps.yml@master
+    with:
+      project: ${{ inputs.project }}
+      project-prefix: apps
+      configuration: ${{ inputs.configuration }}
+      sentry_org: nanogiants-2f
+      sentry_project: crosscom-its-${{ inputs.project}}
+    secrets:
+      SENTRY_AUTH_TOKEN: ${{ needs.load-sentry-auth-token.outputs.SENTRY_AUTH_TOKEN }}

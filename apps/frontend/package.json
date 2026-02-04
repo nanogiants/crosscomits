@@ -1,0 +1,7 @@
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "description": "NextJS Frontend for CrossComITS",
+  "author": "Team Moshpit, NanoGiants <moshpit@NanoGiants.de>",
+  "private": true
+}

@@ -1,0 +1,7 @@
+{
+  "name": "server",
+  "version": "0.1.0",
+  "description": "NestJS Backend for CrossComITS",
+  "author": "Team Moshpit, NanoGiants <moshpit@NanoGiants.de>",
+  "private": true
+}

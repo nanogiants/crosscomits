@@ -1,0 +1,385 @@
+{
+  "navigation": {
+    "mediators": "Sicherheitsmittler*innen",
+    "collections": "Sammlungen",
+    "dashboard": "Dashboard",
+    "faq": "FAQ",
+    "about": "Über",
+    "search": "Suche",
+    "menu": "Benutzermenü öffnen"
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen (FAQ)",
+    "description": "Hier finden Sie Antworten auf die häufigsten Fragen zur Nutzung der CrossCom ITS Plattform.",
+    "needMoreHelp": "Weitere Hilfe benötigt?",
+    "helpText": "Wenn Sie Ihre Frage hier nicht finden, können Sie:",
+    "helpOptions": {
+      "contactMediators": "Sich an die Sicherheitsmittler*innen wenden",
+      "useInfoIcon": "Das Info-Symbol (ℹ️) in der Kopfzeile für weitere Hilfe nutzen",
+      "useSearch": "Die Suchfunktion verwenden, um spezifische Inhalte zu finden"
+    },
+    "questions": {
+      "whatIsPlatform": "Was ist die CrossComITS Plattform?",
+      "whoCanUse": "Wer kann diese App verwenden?",
+      "isFree": "Muss ich für die Nutzung der Plattform bezahlen?",
+      "whatIsMediator": "Was ist eine Sicherheitsmittlerin?",
+      "dontUnderstand": "Was ist, wenn ich etwas nicht verstehe?",
+      "dataSecure": "Sind meine Daten hier sicher?",
+      "canDownload": "Kann ich die Lernmaterialien herunterladen und wiederverwenden?",
+      "canModify": "Kann ich die Geschichten oder Beispiele für meine eigene Gruppe oder Klasse anpassen?"
+    },
+    "answers": {
+      "whatIsPlatform": "CrossComITS ist eine Lernplattform, die Ihnen hilft, sicher online zu bleiben. Sie können einfache Geschichten, Tipps und Werkzeuge zur digitalen Sicherheit erkunden; alles für echte alltägliche Situationen konzipiert.",
+      "whoCanUse": "Alle sind willkommen! Die Plattform wurde speziell für Menschen entwickelt, die ihre digitalen Fähigkeiten verbessern möchten; einschließlich Senioren, Migranten und jüngeren Nutzern.",
+      "isFree": "Nein, die Plattform ist völlig kostenlos zu nutzen.",
+      "whatIsMediator": "Eine Sicherheitsmittlerin ist eine Person aus Ihrer Gemeinschaft, die anderen dabei hilft, den sicheren Umgang mit digitalen Werkzeugen zu lernen. Sie können Workshops organisieren oder Ihre Fragen über die App beantworten.",
+      "dontUnderstand": "Kein Problem! Sie können Geschichten wiederholen, Schritt-für-Schritt-Anleitungen lesen oder eine Sicherheitsmittlerin um Hilfe bitten.",
+      "dataSecure": "Ja. Ihre persönlichen Informationen werden niemals geteilt. Sie können die Plattform nutzen, ohne Ihren echten Namen anzugeben, und Sie müssen kein Konto erstellen, um auf Lerninhalte zuzugreifen.",
+      "canDownload": "Ja! Alle Lerninhalte auf CrossComITS werden als Open Educational Resources (OER) bereitgestellt. Das bedeutet, Sie können sie frei herunterladen, nutzen und teilen, solange Sie die Lizenzbedingungen befolgen.",
+      "canModify": "Ja, Sie sind herzlich eingeladen, die Inhalte anzupassen, um sie besser auf Ihr Publikum abzustimmen - zum Beispiel durch Übersetzung oder Kontextanpassung, solange Sie erwähnen, dass sie von CrossComITS stammen."
+    }
+  },
+  "about": {
+    "title": "Über das Projekt",
+    "intro": {
+      "question": "Fühlst Du Dich manchmal unsicher, wenn Du dein Handy, das Internet oder Apps benutzt?",
+      "support": "Du bist nicht allein – und wir sind da, um Dich zu unterstützen!"
+    },
+    "project": {
+      "name": "CrossComITS steht für Cross-Community IT-Sicherheit. Das Projekt ist eine Zusammenarbeit von Hochschulen und Entwicklerinnen in Deutschland. Gefördert wird es vom Bundesministerium für Bildung und Forschung (BMBF).",
+      "goal": "Es ist das Ziel Menschen zu helfen, sich im digitalen Raum sicherer und wohler zu fühlen.",
+      "diversity": "Wir glauben an Vielfalt, Inklusion und Zugehörigkeit. Deshalb ist unser Ziel: Jede*r soll sich hier wohlfühlen – unabhängig vom Alter, der Herkunft oder dem Wissen über Technik.",
+      "community": "Und das Beste: Du bist nicht allein! Hier kannst Du Dich mit echten Menschen austauschen, Fragen stellen und Deine Erfahrungen teilen."
+    },
+    "development": {
+      "title": "Wir entwickeln:",
+      "materials": "Einfache Lernmaterialien, die unsere Mittlerinnen gestalten – zum Beispiel Geschichten oder Spiele",
+      "platform": "Eine freundliche Online-Plattform, auf der Du mehr über Sicherheit im Internet lernen kannst",
+      "support": "Unterstützung durch Mittlerinnen, die Dir – vielleicht sogar in Deiner Nähe – zur Seite stehen"
+    },
+    "description": "CrossComITS ist ein Lernort, an dem Du entdecken kannst, wie Du Dich im Internet besser schützen und digitale Geräte wie das Handy sicherer nutzen kannst.",
+    "learning": {
+      "title": "Hier findest Du z. B. folgende hilfreiche Materialien für Deinen Alltag:",
+      "fakeMessages": "Wie Du falsche Nachrichten erkennst (z. B. WhatsApp-Betrug oder seltsame E-Mails (Phishing).",
+      "dataProtection": "Wie Du Deine persönlichen Daten schützt.",
+      "passwords": "Wie Du sichere Passwörter erstellst.",
+      "helpOthers": "Wie Du Freund*innen oder Familie bei digitalen Problemen helfen kannst."
+    },
+    "platform": {
+      "forYou": "Diese Plattform ist für Dich und mit echten Geschichten von Menschen wie Dir gemacht.",
+      "noExpert": "Du musst kein Technik-Profi sein.",
+      "noAccount": "Du musst Dich nicht anmelden um loszulegen.",
+      "ownPace": "Du lernst in Deinem eigenen Tempo – und kannst bei Fragen Mittler*innen hier auf der Plattform oder in deiner Nähe ansprechen."
+    },
+    "callToAction": "Bereit, Deinen digitalen Alltag sicherer zu machen? Dann leg los!"
+  },
+  "language": {
+    "switchLanguage": "Sprache wechseln",
+    "german": "Deutsch",
+    "english": "English"
+  },
+  "sorting": {
+    "newest": "Neueste",
+    "oldest": "Älteste",
+    "mostViewed": "Meist gesehen",
+    "mostPopular": "Beliebteste"
+  },
+  "home": {
+    "universityChip": "Ein Projekt der Uni Siegen",
+    "heroTitle": "Sicher im Internet unterwegs!",
+    "heroDescription": "Mit CrossCom ITS bleiben Sie sicher im Internet! Entdecken Sie praxisnahe Beiträge und schützen Sie sich vor Cyber-Bedrohungen. Werden Sie Teil unserer Community!",
+    "section2Title": "Sicher und selbstbestimmt im Netz bewegen",
+    "section2Description": "Unsere Sicherheitsmittler*innen sind Expert:innen in den jeweiligen Bereichen und helfen Ihnen vor Ort oder Online sicherer im Umgang mit dem Internet zu werden. Lernen Sie die Sicherheitsmittler*innen und ihre bereitgestellten Inhalte auf ihren Profilen kennen.",
+    "toMediatorsButton": "Zu den Sicherheitsmittler*innen",
+    "section3Title": "Qualifizierte Inhalte",
+    "section3Description": "Unser Ziel ist es, gemeinsam mit engagierten Menschen die Auseinandersetzung mit dem Thema Datensicherheit in den jeweils bestehenden Gemeinschaften und Netzwerken anzustoßen.",
+    "showMoreButton": "Mehr anzeigen",
+    "section4Title": "Sie wollen Ihr Wissen weitergeben? Werden Sie Wissensmittler*in",
+    "section4Description": "Unser Ziel ist es, gemeinsam mit engagierten Menschen die Auseinandersetzung mit dem Thema Datensicherheit in den jeweils bestehenden Gemeinschaften und Netzwerken anzustoßen.",
+    "joinNowButton": "Jetzt mitmachen!"
+  },
+  "mediators": {
+    "singleResult": "1 Ergebnis",
+    "multipleResults": "{{count}} Ergebnisse",
+    "openFilter": "Filter öffnen",
+    "collections": "Inhalte",
+    "profile": "Profil",
+    "viewProfile": "Profil ansehen",
+    "posts": "Beiträge",
+    "filterByTags": "Nach Tags filtern"
+  },
+  "posts": {
+    "publishedOn": "Beitrag veröffentlicht am {{date}}"
+  },
+  "collections": {
+    "publishedOn": "Sammlung veröffentlicht am {{date}}"
+  },
+  "profile": {
+    "contact": "Kontakt",
+    "aboutMe": "Steckbrief",
+    "skills": "Kenntnisse",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "job": "Beruf",
+    "languages": "Sprachen",
+    "interests": "Interessen",
+    "emailPublicLabel": "E-Mail öffentlich",
+    "emailVisibilityNote": "Ihre E-Mail-Adresse ist für andere Sicherheitsmittler*innen und Moderator*innen immer sichtbar. Mit dieser Einstellung können Sie entscheiden, ob sie auch öffentlich angezeigt wird."
+  },
+  "dashboard": {
+    "unpublishedCollections": "Unveröffentlichte Sammlungen",
+    "unpublishedPosts": "Unveröffentlichte Beiträge",
+    "postsToReview": "Zu überprüfende Beiträge",
+    "yourCollections": "Deine Sammlungen",
+    "yourPosts": "Deine Beiträge",
+    "newCollection": "Neue Sammlung",
+    "newPost": "Neuer Beitrag",
+    "showMoreCollections": "Weitere Sammlungen",
+    "showMorePosts": "Weitere Beiträge",
+    "article": "Artikel",
+    "h5p": {
+      "h5p": "H5P",
+      "ownContributions": "Deine Beiträge",
+      "createNew": "Neue H5P-Inhalte erstellen",
+      "contentId": "ContentId: {{contentId}}",
+      "deleteTitle": "H5P-Inhalt löschen",
+      "deleteBody": "Möchten Sie diesen H5P-Inhalt wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+      "deleteSuccess": "H5P-Inhalt gelöscht",
+      "deleteError": "Fehler beim Löschen des H5P-Inhalts"
+    },
+    "hypermediaNovel": "Hypermedia Novel",
+    "personalArea": "Persönlicher Bereich",
+    "collections": "Sammlungen",
+    "posts": "Beiträge",
+    "h5pContent": "H5P-Inhalte",
+    "hymnContent": "HYMN-Inhalte",
+    "hymn": {
+      "loading": "Laden...",
+      "ownContributions": "Deine Beiträge",
+      "otherContributions": "Andere Beiträge",
+      "createNew": "Neue HYMN-Inhalte erstellen",
+      "hymnKey": "HymnKey: [{{key}}]",
+      "deleteTitle": "HYMN-Inhalt löschen",
+      "deleteBody": "Möchten Sie diesen HYMN-Inhalt wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+      "deleteSuccess": "HYMN-Inhalt gelöscht",
+      "deleteError": "Fehler beim Löschen des HYMN-Inhalts",
+      "errorLoadingEditor": "Fehler beim Laden des HYMN-Editors"
+    },
+    "moderatePosts": "Beiträge moderieren",
+    "manageUsersRoles": "Nutzer & Rollen verwalten",
+    "profile": "Profil",
+    "settings": "Einstellungen",
+    "publicProfile": "Öffentliches Profil",
+    "inviteUser": "Nutzer*in einladen",
+    "logout": "Ausloggen",
+    "hello": "Hallo {{email}}",
+    "edit": "Bearbeiten",
+    "duplicate": "Duplizieren",
+    "archive": "Archivieren",
+    "more": "Mehr",
+    "saveCollection": "Sammlung speichern",
+    "collectionName": "Name der Sammlung",
+    "descriptionText": "Beschreibungstext",
+    "addPostsToCollection": "Füge Beiträge zu deiner Sammlung hinzu!",
+    "addPost": "Beitrag hinzufügen",
+    "savePost": "Beitrag speichern",
+    "preview": "Vorschau",
+    "exitPreview": "Vorschau verlassen",
+    "title": "Titel",
+    "description": "Beschreibung",
+    "createPostsCollections": "Erstelle eigene Beiträge und Sammlungen!",
+    "saving": "Speichern...",
+    "save": "Speichern",
+    "yourData": "Deine Daten"
+  },
+  "common": {
+    "scrollBackToTop": "Zurück nach oben scrollen",
+    "back": "Zurück",
+    "search": "Suche",
+    "download": "Herunterladen",
+    "add": "Hinzufügen",
+    "delete": "Löschen",
+    "close": "Schließen",
+    "saved": "Gespeichert"
+  },
+  "accessibility": {
+    "search": "Suche",
+    "showFaqHelp": "FAQ/Hilfe anzeigen",
+    "showInfo": "Infos anzeigen",
+    "showNotifications": "Mitteilungen anzeigen",
+    "openUserMenu": "Benutzermenü öffnen"
+  },
+  "welcome": {
+    "title": "Hallo, schön dass Du da bist!",
+    "subtitle": "Willkommen in unserer Gemeinschaft für Sicherheit und Privatsphäre im Netz!",
+    "introduction": "Hier sprechen wir offen, ehrlich – und per Du. Denn: Wir schaffen gemeinsam einen geschützten Raum, in dem jede*r dazulernen darf – ganz egal, wie viel Du schon weißt.",
+    "audience": "Ob jung oder alt, neu im Netz oder digital unterwegs seit Jahren: Du bist hier richtig.",
+    "callToAction": "Los geht's – mach's dir gemütlich und entdecke, wie Du sicherer durchs Internet kommst!",
+    "tooltipExplanation": "Tipp: Wenn Du mit der Maus über ein Symbol oder eine Schaltfläche fährst, erscheint eine kleine Erklärung – das sind sogenannte Tooltips. Sie helfen Dir dabei, Dich schnell zurechtzufinden.",
+    "understood": "Verstanden"
+  },
+  "onboarding": {
+    "title": "Willkommen bei CrossComITS!",
+    "subtitle": "Lass uns Dir in wenigen Schritten zeigen, was Dich hier erwartet",
+    "skip": "Überspringen",
+    "next": "Weiter",
+    "back": "Zurück",
+    "getStarted": "Los geht's!",
+    "steps": {
+      "welcome": {
+        "title": "Hallo, schön dass Du da bist! 👋",
+        "description": "Willkommen in unserer Gemeinschaft für Sicherheit und Privatsphäre im Netz! Hier sprechen wir offen, ehrlich – und per Du. Wir schaffen gemeinsam einen geschützten Raum, in dem jede*r dazulernen darf – ganz egal, wie viel Du schon weißt. Ob jung oder alt, neu im Netz oder digital unterwegs seit Jahren: Du bist hier richtig."
+      },
+      "platform": {
+        "title": "Was erwartet Dich hier? 🌟",
+        "description": "CrossComITS ist Deine Plattform für digitale Sicherheit. Entdecke Geschichten, Tipps und Tools zur digitalen Sicherheit, alles speziell für echte Alltagssituationen entwickelt. Los geht's – mach's dir gemütlich und entdecke, wie Du sicherer durchs Internet kommst!"
+      },
+      "community": {
+        "title": "Gemeinsam lernen 🤝",
+        "description": "Tausche Dich mit Sicherheitsmittler*innen aus, stelle Fragen und profitiere von den Erfahrungen anderer. Speichere interessante Beiträge in Deinen eigenen Sammlungen und organisiere sie nach Themen. Du kannst Hilfe-Tipps jederzeit aktivieren oder deaktivieren."
+      },
+      "pwa": {
+        "title": "Als App nutzen 📱",
+        "description": "Du kannst diese Webseite wie eine App direkt auf deinem Startbildschirm speichern – so bist Du schneller drin.\n\n📱 Auf dem Handy: Tippe auf das Menü (⋮) und wähle 'Zum Startbildschirm hinzufügen'.\n\n🖥️ Am Computer: Suche das Installations-Symbol (+) in der Adressleiste.\n\n💡 Tipp: Wenn Du mit der Maus über Symbole fährst, erscheinen hilfreiche Erklärungen!"
+      }
+    }
+  },
+  "guidelines": {
+    "collections": {
+      "title": "Was sind Sammlungen?",
+      "description": "Hast du einen spannenden Beitrag entdeckt, den du später nochmal lesen möchtest? Dann speichere ihn einfach in deiner Sammlung! Mit Sammlungen kannst du dir Beiträge von anderen Nutzer:innen ganz einfach merken (und thematisch in Alben kategorisieren) – übersichtlich und jederzeit griffbereit.",
+      "tip": "Tipp: Du kannst deine Sammlungen auch in deinem Profil anheften. So zeigst du anderen, welche Themen dich interessieren und welche Beiträge du besonders lesenswert findest.",
+      "settings": "Ob deine Sammlungen privat bleiben oder öffentlich sichtbar sind, entscheidest du selbst – ganz einfach in deinen Einstellungen."
+    }
+  },
+  "pwa": {
+    "title": "Möchtest Du die Plattform wie eine App nutzen? Kein Problem!",
+    "description": "Du kannst diese Webseite wie eine App direkt auf deinem Startbildschirm speichern – so bist Du schneller drin.",
+    "install": {
+      "title": "App installieren",
+      "button": "Installieren",
+      "install": "Installieren",
+      "ios": "Hinzufügen",
+      "description": {
+        "default": "Installiere die Plattform als App für schnelleren Zugriff direkt vom Startbildschirm.",
+        "ios": "Tippe auf das Teilen-Symbol und wähle 'Zum Home-Bildschirm' um die App zu installieren.",
+        "manual": "Um diese App zu installieren, suche nach dem Installations-Symbol in der Adressleiste deines Browsers oder schaue im Browser-Menü nach 'App installieren' oder 'Zum Startbildschirm hinzufügen'."
+      }
+    },
+    "mobile": {
+      "banner": {
+        "title": "CrossComITS App installieren",
+        "description": {
+          "default": "Schnellerer Zugriff und offline arbeiten",
+          "ios": "Zum Startbildschirm hinzufügen für schnellen Zugriff"
+        }
+      },
+      "title": "Auf dem Handy:",
+      "android": {
+        "title": "Android (z. B. Samsung, Xiaomi, usw.):",
+        "step1": "1. Öffne die Plattform im Internet (z. B. mit dem Chrome-Browser).",
+        "step2": "2. Oben rechts siehst Du drei Punkte (⋮). Drauf tippen.",
+        "step3": "3. Dann \"Zum Startbildschirm hinzufügen\" auswählen.",
+        "step4": "4. Bestätigen – fertig! Jetzt ist ein Symbol auf Deinem Handy, wie bei einer App."
+      },
+      "iphone": {
+        "title": "iPhone:",
+        "step1": "1. Öffne die Plattform im Safari-Browser.",
+        "step2": "2. Unten siehst du ein Kästchen mit einem Pfeil nach oben (🡱). Drauf tippen.",
+        "step3": "3. Wähle \"Zum Home-Bildschirm\".",
+        "step4": "4. Noch bestätigen – und Du findest die Plattform als App auf deinem Startbildschirm."
+      }
+    },
+    "desktop": {
+      "title": "Am Computer (z. B. mit Chrome oder Edge):",
+      "step1": "1. Öffne die Plattform im Browser.",
+      "step2": "2. Oben – ganz rechts in der Adresszeile – erscheint ein kleines Pluszeichen [+] oder ein Kästchen.",
+      "step3": "3. Draufklicken, dann \"App installieren\" auswählen.",
+      "step4": "4. Die Plattform öffnet sich wie ein Programm – ganz ohne Browser drumherum!"
+    },
+    "conclusion": "Danach kannst Du die Plattform direkt starten – ohne Umweg über den Browser!"
+  },
+  "offline": {
+    "title": "Du bist offline",
+    "description": "Es sieht so aus, als hättest du gerade keine Internetverbindung. Einige Funktionen sind möglicherweise nicht verfügbar, aber du kannst weiterhin auf zwischengespeicherte Inhalte zugreifen.",
+    "reload": "Seite neu laden",
+    "retry": "Erneut versuchen",
+    "backOnline": "Du bist wieder online! Klicke auf neu laden, um die Seite zu aktualisieren.",
+    "checkConnection": "Bitte überprüfe deine Internetverbindung und versuche es erneut.",
+    "features": {
+      "title": "Offline verfügbar:",
+      "description": "• Zuvor geladene Inhalte anzeigen\n• Entwürfe bearbeiten (lokal gespeichert)\n• Zwischengespeicherte Seiten durchsuchen"
+    }
+  },
+  "network": {
+    "offline": "Du bist offline. Einige Funktionen sind möglicherweise eingeschränkt.",
+    "backOnline": "Du bist wieder online!"
+  },
+  "preferences": {
+    "hintsEnabled": "Hinweise anzeigen",
+    "hintsDescription": "Zeige Hilfshinweise und Tipps beim ersten Besuch einer Seite",
+    "hintsDisabledInfo": "Wenn Sie Hinweise wieder aktivieren möchten, können Sie diese Einstellung jederzeit hier ändern.",
+    "resetGuidelines": "Alle Hinweise zurücksetzen",
+    "resetGuidelinesDescription": "Alle bereits angezeigten Hinweise werden zurückgesetzt und beim nächsten Besuch wieder angezeigt",
+    "hintsAndTips": "Hinweise & Tipps",
+    "resetSuccessMessage": "Alle Hinweise wurden zurückgesetzt - Die Hinweise werden beim nächsten Besuch wieder angezeigt!",
+    "installApp": "Als App installieren",
+    "installAppDescription": "Installiere die Plattform als App auf deinem Gerät für schnelleren Zugriff",
+    "showInstallGuide": "Installationsanleitung anzeigen",
+    "showOnboarding": "Einführung anzeigen",
+    "showOnboardingDescription": "Die Plattform-Einführung erneut anzeigen"
+  },
+  "tooltips": {
+    "faq": "Häufig gestellte Fragen aufrufen",
+    "help": "Hilfe für Mediator*innen anzeigen",
+    "notifications": "Benachrichtigungen anzeigen",
+    "userMenu": "Benutzermenü öffnen",
+    "language": "Sprache wechseln"
+  },
+  "notifications": {
+    "title": "Benachrichtigungen",
+    "noNotifications": "Keine Benachrichtigungen",
+    "markAllAsRead": "Alle als gelesen markieren",
+    "markAsRead": "Als gelesen markieren",
+    "delete": "Löschen",
+    "newPostForReview": "Neuer Beitrag zur Prüfung",
+    "postPendingDescription": "Der Beitrag \"{{title}}\" wartet auf Freigabe.",
+    "errorFetchingNotifications": "Fehler beim Laden der Benachrichtigungen",
+    "errorMarkingAsRead": "Fehler beim Markieren als gelesen",
+    "errorDeleting": "Fehler beim Löschen der Benachrichtigung",
+    "viewPost": "Beitrag ansehen",
+    "reviewPost": "Beitrag prüfen",
+    "from": "von",
+    "justNow": "Gerade eben",
+    "minutesAgo": "vor {{count}} Minuten",
+    "hoursAgo": "vor {{count}} Stunden",
+    "daysAgo": "vor {{count}} Tagen",
+    "weeksAgo": "vor {{count}} Wochen"
+  },
+  "contactAuthor": {
+    "title": "Autor*in kontaktieren",
+    "buttonText": "Autor*in kontaktieren",
+    "description": "Denk daran, nett zueinander zu sein",
+    "form": {
+      "title": "Betreff",
+      "titlePlaceholder": "Worum geht es in Ihrer Nachricht?",
+      "email": "Ihre E-Mail-Adresse",
+      "emailPlaceholder": "ihre@email.de",
+      "message": "Nachricht",
+      "messagePlaceholder": "Schreiben Sie hier Ihre Nachricht...",
+      "send": "Nachricht senden",
+      "cancel": "Abbrechen"
+    },
+    "validation": {
+      "titleRequired": "Betreff ist erforderlich",
+      "titleMaxLength": "Betreff darf maximal 200 Zeichen lang sein",
+      "emailRequired": "E-Mail-Adresse ist erforderlich",
+      "emailInvalid": "E-Mail-Adresse ist ungültig",
+      "messageRequired": "Nachricht ist erforderlich",
+      "messageMaxLength": "Nachricht darf maximal 1000 Zeichen lang sein"
+    },
+    "success": "Ihre Nachricht wurde erfolgreich gesendet!",
+    "error": "Fehler beim Senden der Nachricht. Bitte versuchen Sie es erneut.",
+    "authorNotFound": "Autor*in nicht gefunden"
+  }
+}

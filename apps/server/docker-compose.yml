@@ -1,0 +1,54 @@
+version: '3.5'
+name: crosscom-its-server
+
+services:
+  mysql:
+    container_name: crosscom-its-mysql
+    platform: linux/amd64
+    image: mysql:5.7
+    restart: always
+    environment:
+      MYSQL_DATABASE: crosscom-its
+      MYSQL_ROOT_PASSWORD: password
+    command: --character-set-server=utf8 --init_connect='SET collation_connection = utf8_unicode_ci' --collation-server=utf8_unicode_ci --skip-character-set-client-handshake --skip-name-resolve
+    ports:
+      - 11000:3306
+
+  s3proxy:
+    container_name: crosscom-its-s3proxy
+    image: andrewgaul/s3proxy
+    restart: always
+    environment:
+      - S3PROXY_AUTHORIZATION=none
+      - S3PROXY_IGNORE_UNKNOWN_HEADERS=true
+      - S3PROXY_CORS_ALLOW_ALL=true
+      - LOG_LEVEL=debug
+    ports:
+      - 11001:80
+
+  mongodb:
+    container_name: crosscom-its-mongodb
+    image: mongo:latest
+    restart: always
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: password
+      MONGO_INITDB_DATABASE: h5p
+    ports:
+      - '27017:27017'
+    volumes:
+      - mongodb_data:/data/db
+
+  redis:
+    container_name: crosscom-its-redis
+    image: redis:alpine
+    command: --port 6380
+    ports:
+      - '6380:6380'
+    volumes:
+      - redis_data:/data
+
+volumes:
+  mongodb_data:
+  s3proxy_data:
+  redis_data:

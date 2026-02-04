@@ -1,0 +1,61 @@
+name: Quality Check (Lint, Test, Build, Sonarcloud)
+
+on:
+  pull_request:
+    branches:
+      - master
+      - develop
+      - 'release/**'
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches:
+      - master
+      - develop
+      - 'release/**'
+  workflow_dispatch:
+
+jobs:
+  fail_if_pull_request_is_draft:
+    if: github.event.pull_request.merged == false
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Fails in order to indicate that pull request needs to be marked as ready to review and unit tests workflow needs to pass.
+        if: github.event.pull_request.draft == true
+        run: exit 1
+
+  test:
+    runs-on: ubuntu-22.04
+    needs: [fail_if_pull_request_is_draft]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Cache node_modules
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: '**/node_modules'
+          key: ${{ runner.os }}-modules-${{ hashFiles('**/package-lock.json') }}
+      - name: Install dependencies
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: npm i --legacy-peer-deps --include=optional
+      - uses: nrwl/nx-set-shas@v4
+        with:
+          main-branch-name: 'master'
+      - name: Lint affected
+        run: npx nx affected -t lint --parallel=3
+      - name: Format check affected
+        run: npx nx affected -t format-check --parallel=3
+      - name: Test affected
+        run: npx nx affected -t test --parallel=3 --codeCoverage
+      - name: Build affected
+        run: npx nx affected -t build --parallel=3
+      - name: Run Sonarcloud Analysis
+        run: npx nx affected -t sonar --parallel=1
+        env:
+          SONAR_LOGIN: ${{ secrets.SONAR_LOGIN }}

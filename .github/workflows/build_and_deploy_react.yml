@@ -1,0 +1,55 @@
+name: Build and Deploy React Project
+
+on:
+  workflow_dispatch:
+    inputs:
+      configuration:
+        description: 'Configuration to use'
+        required: true
+        type: choice
+        options:
+          - development
+          - staging
+          - production
+      deploy:
+        description: 'Deploy image to ECS'
+        required: true
+        type: boolean
+
+permissions:
+  contents: read
+  packages: write
+  id-token: write
+
+jobs:
+  load-dotenv:
+    uses: nanogiants/nanogiants-reusable-actions/.github/workflows/_load_dotenv_from_1password.yml@master
+    with:
+      item_reference: CrossComITS/CrossComITS_frontend_${{ inputs.configuration }}_Dotenv/.env.${{ inputs.configuration }}
+    secrets:
+      OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
+
+  build-and-push-to-ecr:
+    needs: [load-dotenv]
+    uses: nanogiants/nanogiants-reusable-actions/.github/workflows/_nx_build_and_push_docker_image_to_aws_ecr.yml@master
+    with:
+      project: frontend
+      project-prefix: apps
+      repository: crosscom-its-frontend-${{ inputs.configuration }}
+      oidc_role: arn:aws:iam::151297919365:role/crosscom-its-frontend-${{ inputs.configuration }}-github-deploy-role
+      aws_region: eu-central-1
+    secrets:
+      APPLICATION_DOTENV: ${{ needs.load-dotenv.outputs.dotenv }}
+
+  deploy-to-ecs-with-fargate:
+    if: inputs.deploy == true
+    needs: [build-and-push-to-ecr]
+    uses: nanogiants/nanogiants-reusable-actions/.github/workflows/_deploy_docker_image_to_aws_fargate.yml@master
+    with:
+      oidc_role: arn:aws:iam::151297919365:role/crosscom-its-frontend-${{ inputs.configuration }}-github-deploy-role
+      image: ${{ needs.build-and-push-to-ecr.outputs.image }}
+      aws_region: eu-central-1
+      ecs_service: crosscom-its-frontend-${{ inputs.configuration }}-service
+      ecs_cluster: crosscom-its-frontend-${{ inputs.configuration }}-cluster
+      ecs_task_definition_family: crosscom-its-frontend-${{ inputs.configuration }}-task-definition
+      ecs_container_name: crosscom-its-frontend-${{ inputs.configuration }}-container

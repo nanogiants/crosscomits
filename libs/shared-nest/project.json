@@ -1,0 +1,79 @@
+{
+  "name": "shared-nest",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/shared-nest/src",
+  "projectType": "library",
+  "tags": ["scope:shared-nest", "type:lib"],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/shared-nest",
+        "main": "libs/shared-nest/src/index.ts",
+        "tsConfig": "libs/shared-nest/tsconfig.lib.json",
+        "assets": ["libs/shared-nest/*.md"]
+      }
+    },
+    "lint": {
+      "executor": "@nx/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/shared-nest/src/**/*.{ts,tsx}"]
+      },
+      "configurations": {
+        "fix": {
+          "fix": true
+        }
+      }
+    },
+    "format-check": {
+      "executor": "nx:run-commands",
+      "outputs": [],
+      "options": {
+        "command": "prettier --check \"src/**/*.{ts,tsx}\"",
+        "cwd": "libs/shared-nest"
+      }
+    },
+    "format-write": {
+      "executor": "nx:run-commands",
+      "outputs": [],
+      "options": {
+        "command": "prettier --write \"src/**/*.{ts,tsx}\"",
+        "cwd": "libs/shared-nest"
+      }
+    },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "options": {
+        "jestConfig": "libs/shared-nest/jest.config.ts",
+        "passWithNoTests": true,
+        "codeCoverage": true,
+        "coverageDirectory": "coverage/libs/shared-nest",
+        "coverageReporters": ["json", "lcov", "clover"]
+      },
+      "configurations": {
+        "ci": {
+          "ci": true,
+          "codeCoverage": true
+        }
+      }
+    },
+    "sonar": {
+      "executor": "@koliveira15/nx-sonarqube:scan",
+      "options": {
+        "name": "shared-nest",
+        "hostUrl": "https://sonarcloud.io",
+        "projectKey": "nanogiants_crosscom-its-shared-nest",
+        "organization": "nanogiants",
+        "qualityGate": true,
+        "qualityGateTimeout": "300",
+        "extra": {
+          "sonar.coverage.exclusions": "**/*.module.ts,**/*.*spec.ts",
+          "sonar.projectName": "crosscom-its-shared-nest"
+        }
+      }
+    }
+  }
+}

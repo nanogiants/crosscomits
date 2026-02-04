@@ -1,0 +1,17 @@
+# see https://github.com/evilmartians/lefthook/blob/master/docs/configuration.md#run for keywords like {staged_files}
+
+pre-commit:
+  parallel: true
+  commands:
+    eslint:
+      run: npm exec -- nx run-many -t lint
+    prettier:
+      run: npm exec -- nx run-many -t format-check
+    tsc:
+      run: npm exec -- nx run-many -t tsc
+
+commit-msg:
+  parallel: true
+  commands:
+    commitlint:
+      run: npm exec -- commitlint --edit "$1"
