@@ -7,58 +7,54 @@ CrossComITS is a modern learning management platform designed for creating, mana
 <table>
   <tr>
     <td width="33%" align="center">
-      <img src="./art/01-dashboard.jpeg" alt="Dashboard" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
+      <img src="./art/01-dashboard.jpeg" alt="Dashboard" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: contain;">
+      <br><em>Homepage</em>
+    </td>
+    <td width="33%" align="center">
+      <img src="./art/02-lesson-overview.jpeg" alt="Lesson Overview" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: contain;">
       <br><em>Main Dashboard</em>
     </td>
     <td width="33%" align="center">
-      <img src="./art/02-lesson-overview.jpeg" alt="Lesson Overview" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-      <br><em>Lesson Overview</em>
-    </td>
-    <td width="33%" align="center">
-      <img src="./art/03-lesson-detail.jpeg" alt="Lesson Detail" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-      <br><em>Lesson Detail View</em>
+      <img src="./art/03-lesson-detail.jpeg" alt="Lesson Detail" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: contain;">
+      <br><em>Login</em>
     </td>
   </tr>
   <tr>
     <td width="33%" align="center">
-      <img src="./art/04-content-editor.jpeg" alt="Content Editor" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-      <br><em>Rich Text Editor</em>
+      <img src="./art/04-content-editor.jpeg" alt="Content Editor" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: contain;">
+      <br><em>Collection Overview</em>
     </td>
     <td width="33%" align="center">
-      <img src="./art/05-h5p-integration.jpeg" alt="H5P Integration" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-      <br><em>H5P Integration</em>
+      <img src="./art/05-h5p-integration.jpeg" alt="H5P Integration" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: contain;">
+      <br><em>Lesson Details</em>
     </td>
     <td width="33%" align="center">
-      <img src="./art/06-user-management.jpeg" alt="User Management" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-      <br><em>User Management</em>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" align="center">
-      <img src="./art/07-course-structure.jpeg" alt="Course Structure" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-      <br><em>Course Structure</em>
-    </td>
-    <td width="33%" align="center">
-      <img src="./art/08-media-library.jpeg" alt="Media Library" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-      <br><em>Media Library</em>
-    </td>
-    <td width="33%" align="center">
-      <img src="./art/09-lesson-creation.jpeg" alt="Lesson Creation" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-      <br><em>Lesson Creation</em>
+      <img src="./art/06-user-management.jpeg" alt="User Management" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: contain;">
+      <br><em>FAQ</em>
     </td>
   </tr>
   <tr>
     <td width="33%" align="center">
-      <img src="./art/10-interactive-content.jpeg" alt="Interactive Content" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-      <br><em>Interactive Content</em>
+      <img src="./art/07-course-structure.jpeg" alt="Course Structure" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: contain;">
+      <br><em>About Page</em>
     </td>
     <td width="33%" align="center">
-      <img src="./art/11-course-management.jpeg" alt="Course Management" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-      <br><em>Course Management</em>
+      <img src="./art/08-media-library.jpeg" alt="Media Library" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: contain;">
+      <br><em>Management Dashboard</em>
     </td>
     <td width="33%" align="center">
-      <img src="./art/12-admin-panel.jpeg" alt="Admin Panel" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-      <br><em>Admin Panel</em>
+      <img src="./art/09-lesson-creation.jpeg" alt="Lesson Creation" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: contain;">
+      <br><em>Lesson Management</em>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <img src="./art/10-interactive-content.jpeg" alt="Interactive Content" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: contain;">
+      <br><em>Your content</em>
+    </td>
+    <td width="33%" align="center">
+      <img src="./art/11-course-management.jpeg" alt="Course Management" style="border: 2px solid #ddd; border-radius: 8px; width: 100%; height: 200px; object-fit: contain;">
+      <br><em>Content Management</em>
     </td>
   </tr>
 </table>
